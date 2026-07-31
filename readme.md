@@ -118,6 +118,3 @@ An AI-powered hyper-local mutual aid platform that connects community members wi
 
 ---
 
-## ✨ Motto
-
-> **"Learning, building, and improving—one project at a time."**
