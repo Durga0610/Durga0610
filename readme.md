@@ -60,7 +60,7 @@ A web-based digital queue management system that enables online token booking an
 
 ---
 
-### 🤝 NeighborNet *(Group Project)*
+### 🤝 NeighborNet (Group Project)
 
 **Tech Stack:** React, HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, Socket.IO, Firebase Authentication, Gemini API
 
